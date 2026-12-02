@@ -2,83 +2,83 @@
 
 Personal academic website of Vikas Kumar, live at <https://wmivikas.github.io>.
 
-A single page in the AcademicPages style: a sticky profile sidebar on the left,
-emoji-headed sections on the right (About, News, Research, Publications,
-Education, Experience, Contact), with light and dark themes. Plain HTML, CSS and
-JavaScript — no build step, so a push is live in about a minute.
+Built on the [Showlit](https://github.com/pm25/showlit) template (React, Vite,
+Tailwind), trimmed to an About page and a Publications page.
 
-## Editing
+## Updating the website
 
-All content lives in one file: `assets/data/site-content.json`.
+**Everything you change is in one file: [`config/content.yaml`](config/content.yaml).**
+Edit it, commit, push. About two minutes later the site is updated.
 
-| Block | What it controls |
+| To change… | Edit in `config/content.yaml` |
 | --- | --- |
-| `site` | Browser tab title, footer name, "last updated" date, and `authorName` (bolded in author lists) |
-| `profile` | Sidebar: photo, name, one-line bio, location, institution |
-| `contact` | Sidebar links: email, Google Scholar, GitHub, LinkedIn, ORCID, X, CV. Empty values are hidden |
-| `about` | The heading and the intro paragraph at the top |
-| `news` | Dated news items |
-| `research` | The research paragraph |
-| `publications` | All papers (see below) |
-| `education`, `experience` | Timeline entries: `when`, `place`, `url`, `details` |
-| `contactSection` | The closing contact paragraph |
+| Name, email, location, the line under your name | `profile:` |
+| The About Me text | `profile:` → `biography:` |
+| News | `news:` |
+| Education / work experience | `education:` / `workExperience:` |
+| Publications (and which appear on the home page) | `publications:` |
+| Talks, service, skills | `talks:` / `services:` / `skills:` |
+| Order of sections on the home page, or hiding one | `homepage:` |
+| Browser-tab title, search-engine description | `site:` |
 
-Fields ending in `Html` accept links (`<a href="...">`). Every section with no
-items is hidden automatically, and so is its link in the top navigation.
+The file has comments and a copy-ready example for every kind of entry.
+Three rules cover almost every mistake:
 
-### Publications
+1. **Indent with spaces, never tabs.** Copy an existing entry and change its
+   values; that keeps the indentation right.
+2. **Put text in `"double quotes"`**, and write a quote *inside* text as `\"`.
+3. **An empty list `[]` is fine** — that section simply hides itself.
 
-Each paper in `publications.items` has:
+### Images
 
-- `title`, `authors`, `venue`, `year`
-- `links` — e.g. `[{ "label": "Paper", "url": "https://..." }]`; links with an
-  empty `url` are hidden
-- `selected: true` — shown as an image card under **Selected Publications**,
-  with `image`, `badge` (the label on the image, e.g. `ICML 2026`) and `summary`
-- otherwise `category` — `conference`, `journal` or `preprint` — puts it in that
-  list. Each paper appears in exactly one place.
+- **Profile photo:** replace `public/images/profile.jpg` (keep the name), or put
+  a new file in `public/images/` and set `profileImage: "/images/yourfile.jpg"`.
+- **Tab icon:** replace `public/images/tab_icon.png`. For phone home screens,
+  also replace `public/images/apple-touch-icon.png` (180×180, no transparency).
+- **Logos** for education or talks: put the file in `public/images/` and write
+  `logo: "/images/name.png"`, or paste a full `https://` image link.
 
-Section headings and their emoji are set in `publications.selectedHeading` and
-`publications.groups`.
+## If a change doesn't appear
 
-## Changing the tab icon
+Open the repository's **Actions** tab on GitHub.
 
-The icon is one image: `assets/images/tab_icon.png`.
+- **Green tick:** the site is published. Refresh with `Ctrl+Shift+R`.
+- **Red cross:** the build stopped because of a mistake, and **your live site
+  still shows the previous version** — a typo can't take it down. GitHub also
+  emails you. Click the failed run → **build** → the red step, and read the
+  message: it names the line in `content.yaml` to fix, for example:
 
-1. Replace `assets/images/tab_icon.png` with your new image, keeping the same
-   name. Use a square PNG, ideally 180×180 or larger; a transparent background
-   is fine.
-2. Replace `assets/images/apple-touch-icon.png` too. Phones use this one when
-   someone adds the site to their home screen. Use a 180×180 PNG **without**
-   transparency, because iPhones fill transparent areas with black.
-3. In `index.html` and `404.html`, raise the `?v=` number after both icon
-   file names (for example `?v=3` to `?v=4`). Browsers keep icons for a long
-   time and only fetch the new one when the link changes.
+  ```
+  ❌ config/content.yaml is not valid YAML at line 87, column 26
+  ❌ Unknown section "educaton:" in config/content.yaml.
+  src/data/news.ts: Property 'text' is missing ...   (a news entry has no text:)
+  ```
 
-## Files
+  Fix the line, commit and push again.
 
-- `index.html` — page shell, share-preview tags, theme script
-- `assets/css/style.css` — all styling; colours are variables at the top
-- `assets/js/main.js` — reads the JSON and renders the page
-- `assets/images/` — profile photo, paper figures, icons
-- `404.html` — page-not-found
+## Previewing on your computer (optional)
 
-When you change `style.css` or `main.js`, also change the `?v=...` number after
-them in `index.html` (and the CSS one in `404.html`). Browsers keep those files
-for 10 minutes; a new number makes them fetch the new version straight away
-instead of mixing the new page with old files. Content edits in the JSON file
-don't need this.
-
-## Local preview
+Needs [Node.js 22](https://nodejs.org/).
 
 ```bash
-python3 -m http.server 8000
+npm ci          # once
+npm run dev     # live preview at http://localhost:5173, reloads as you edit
+npm run build   # the same check GitHub runs before publishing
 ```
 
-Then open <http://localhost:8000>. Opening `index.html` directly from disk will
-not work, because the browser blocks loading the JSON file.
+## How it fits together
 
-## Deployment
+- `config/content.yaml` — all content.
+- `scripts/` — turn the YAML into typed data in `src/data/` (generated on every
+  build; not committed, never edit it).
+- `src/types/content.ts` — the expected shape of every entry. This is what makes
+  a missing or misspelled field fail the build instead of breaking the page.
+- `src/pages/` — the About and Publications pages; `src/pages/home/sections/`
+  holds one file per home-page section.
+- `.github/workflows/ci.yaml` — builds and publishes on every push to `main`.
+  GitHub Pages must be set to **Source: GitHub Actions** (Settings → Pages).
 
-GitHub Pages serves the `main` branch (Settings → Pages → Deploy from a branch →
-`main` / root). Pushing to `main` updates the site.
+## Credits
+
+Template: [Showlit](https://github.com/pm25/showlit) by pm25, MIT licence (see
+[`LICENSE`](LICENSE)). The footer credit is kept as the template author asks.

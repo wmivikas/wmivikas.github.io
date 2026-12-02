@@ -3,117 +3,30 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vikas Kumar</title>
-    <meta
-      name="description"
-      content="Vikas Kumar — PhD student, EECS, IISER Bhopal. Research on intelligent systems and applied machine learning."
-    />
-    <meta name="author" content="Vikas Kumar" />
-    <link rel="canonical" href="https://wmivikas.github.io/" />
+    <!-- The %...% values are filled in from config/content.yaml at build time (see vite.config.ts). -->
+    <title>%SITE_NAME%</title>
+    <meta name="description" content="%SITE_DESCRIPTION%" />
+    <meta name="author" content="%SITE_AUTHOR%" />
+    <link rel="canonical" href="%SITE_URL%" />
+
+    <link rel="icon" type="image/png" href="%BASE%images/tab_icon.png" />
+    <link rel="apple-touch-icon" href="%BASE%images/apple-touch-icon.png" />
+    <link rel="manifest" href="%BASE%site.webmanifest" />
 
     <!-- Link previews on WhatsApp, LinkedIn, X, Slack -->
     <meta property="og:type" content="profile" />
-    <meta property="og:site_name" content="Vikas Kumar" />
-    <meta property="og:title" content="Vikas Kumar" />
-    <meta
-      property="og:description"
-      content="PhD student, EECS, IISER Bhopal. Research on intelligent systems and applied machine learning."
-    />
-    <meta property="og:url" content="https://wmivikas.github.io/" />
-    <meta property="og:image" content="https://wmivikas.github.io/assets/images/pic_vikas_1.jpg" />
+    <meta property="og:site_name" content="%SITE_NAME%" />
+    <meta property="og:title" content="%SITE_NAME%" />
+    <meta property="og:description" content="%SITE_DESCRIPTION%" />
+    <meta property="og:url" content="%SITE_URL%" />
+    <meta property="og:image" content="%SITE_IMAGE%" />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Vikas Kumar" />
-    <meta
-      name="twitter:description"
-      content="PhD student, EECS, IISER Bhopal. Research on intelligent systems and applied machine learning."
-    />
-    <meta name="twitter:image" content="https://wmivikas.github.io/assets/images/pic_vikas_1.jpg" />
-
-    <link rel="icon" type="image/png" href="assets/images/tab_icon.png?v=3" />
-    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png?v=3" />
-    <link rel="manifest" href="site.webmanifest" />
-    <meta name="apple-mobile-web-app-title" content="Vikas" />
-    <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
-    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1b1d21" />
-
-    <link rel="stylesheet" href="assets/css/style.css?v=20261121e" />
-
-    <!-- Runs before first paint so dark-mode visitors never see a white flash. -->
-    <script>
-      (function () {
-        try {
-          const saved = localStorage.getItem("site-theme");
-          const theme =
-            saved === "light" || saved === "dark"
-              ? saved
-              : window.matchMedia("(prefers-color-scheme: dark)").matches
-                ? "dark"
-                : "light";
-          document.documentElement.setAttribute("data-theme", theme);
-        } catch (error) {
-          document.documentElement.setAttribute("data-theme", "light");
-        }
-      })();
-    </script>
-
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Vikas Kumar",
-        "url": "https://wmivikas.github.io/",
-        "image": "https://wmivikas.github.io/assets/images/pic_vikas_1.jpg",
-        "jobTitle": "PhD Student",
-        "email": "mailto:vikas25@iiserb.ac.in",
-        "affiliation": {
-          "@type": "CollegeOrUniversity",
-          "name": "Indian Institute of Science Education and Research Bhopal",
-          "url": "https://www.iiserb.ac.in/"
-        },
-        "sameAs": ["https://github.com/wmivikas", "https://www.linkedin.com/in/wmivikas/"]
-      }
-    </script>
+    <meta name="twitter:title" content="%SITE_NAME%" />
+    <meta name="twitter:description" content="%SITE_DESCRIPTION%" />
+    <meta name="twitter:image" content="%SITE_IMAGE%" />
   </head>
   <body>
-    <a class="skip-link" href="#profile-content">Skip to content</a>
-
-    <header class="site-header">
-      <nav class="site-nav" aria-label="Primary">
-        <a class="brand" href="#about">Homepage</a>
-        <div class="nav-links">
-          <a href="#about">About</a>
-          <a href="#research">Research</a>
-          <a href="#news">News</a>
-          <a href="#publications">Publications</a>
-          <a href="#contact">Contact</a>
-        </div>
-        <button
-          type="button"
-          id="theme-toggle"
-          class="theme-toggle"
-          aria-label="Switch to dark mode"
-          title="Switch theme"
-        >
-          <span id="theme-toggle-icon" aria-hidden="true">☾</span>
-        </button>
-      </nav>
-    </header>
-
-    <div class="page">
-      <aside class="sidebar" id="sidebar" aria-label="Profile"></aside>
-      <main class="content" id="profile-content">
-        <noscript>JavaScript is required to load this page. Please enable JavaScript.</noscript>
-      </main>
-    </div>
-
-    <footer class="site-footer">
-      <p>
-        © <span id="year"></span> <span id="footer-owner">Vikas Kumar</span>.
-        <span id="footer-last-updated" hidden></span>
-      </p>
-    </footer>
-
-    <script src="assets/js/main.js?v=20261121e"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

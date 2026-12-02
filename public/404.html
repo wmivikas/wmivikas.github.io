@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Page not found</title>
+    <meta name="robots" content="noindex" />
+    <script>
+      // The site uses /#/page addresses. Send /some/path to /#/some/path so the
+      // site's own "page not found" screen is shown instead of GitHub's.
+      window.location.replace("/#" + window.location.pathname + window.location.search);
+    </script>
+  </head>
+  <body>
+    <p><a href="/">Go to the homepage</a></p>
+  </body>
+</html>

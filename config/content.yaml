@@ -1,0 +1,169 @@
+# =====================================================================
+#  ALL WEBSITE CONTENT LIVES IN THIS ONE FILE.
+#
+#  How to edit safely:
+#   - Indentation matters: use spaces, never tabs. Copy an existing entry
+#     and change its values; that keeps the indentation right.
+#   - Put text in "double quotes". Inside quotes, write a double quote as \"
+#   - A list you don't need can stay empty: []  (that section then hides
+#     itself on the page).
+#   - Images: put the file in public/images/ and write "/images/name.jpg",
+#     or use a full https:// link.
+#
+#  When you push, GitHub builds the site. If something in this file is
+#  wrong, the build stops, GitHub emails you, and the live site keeps its
+#  previous version, so a typo can never take your website down.
+#  See README.md for how to find the error message.
+# =====================================================================
+
+
+# ---------------------------------------------------------------------
+# Website: browser-tab title and the text search engines show.
+# ---------------------------------------------------------------------
+site:
+  name: "Vikas Kumar"
+  description: "Vikas Kumar, PhD student at IISER Bhopal working on intelligent systems and applied machine learning."
+  author: "Vikas Kumar"
+  repoUrl: "https://github.com/wmivikas/wmivikas.github.io"
+
+
+# ---------------------------------------------------------------------
+# Order of the sections on the home page. Delete a line to hide that
+# section; move lines to reorder. Available sections:
+#   Introduction, News, Experience, Publications, Talks, Services, Skills
+# ---------------------------------------------------------------------
+homepage:
+  - Introduction
+  - News
+  - Experience
+  - Publications
+  - Talks
+  - Services
+  - Skills
+
+
+# ---------------------------------------------------------------------
+# Profile card and biography (top of the home page).
+# ---------------------------------------------------------------------
+profile:
+  name: "Vikas Kumar"
+  headline: "IISER Bhopal"          # line under your name; use null to hide
+  email: "vikas25@iiserb.ac.in"     # click-to-copy under your name
+  location: "Bhopal, India"         # use null to hide
+  profileImage: "/images/profile.jpg"
+
+  # Icon links under your name. Leave as [] for none. Example to copy:
+  #   links:
+  #     - name: "GitHub"
+  #       url: "https://github.com/wmivikas"
+  #       icon:
+  #         name: "FaGithub"
+  #         package: "react-icons/fa6"
+  # Other icon names: FaLinkedin, FaGoogleScholar, FaOrcid, FaXTwitter,
+  # FaRegIdBadge (CV). Browse more at https://react-icons.github.io/react-icons/
+  links: []
+
+  # The "About Me" text. HTML is allowed: <a href="...">link</a>,
+  # <strong>bold</strong>, <em>italic</em>. A blank line starts a new
+  # paragraph.
+  biography: |
+    👋 Hi! I am a second-year PhD student at the <a href="https://www.iiserb.ac.in/" target="_blank" rel="noopener noreferrer">Indian Institute of Science Education and Research (IISER) Bhopal</a>, advised by <a href="https://loneharoon.github.io/" target="_blank" rel="noopener noreferrer">Dr. Haroon R. Lone</a>. My research focuses on intelligent systems and applied machine learning.
+
+    I study how to build models that hold up outside the lab: learning from noisy, real-world signals and turning them into intelligent systems that can actually be deployed. Alongside research, I enjoy building and shipping small, practical tools.
+
+    I'm always open to discussing research, so feel free to <a href="mailto:vikas25@iiserb.ac.in">reach out</a>.
+
+
+# ---------------------------------------------------------------------
+# News, newest first. link and linkLabel are optional.
+# ---------------------------------------------------------------------
+news:
+  - date: "Mar 2026"
+    text: "Poster presentation at the EECS Symposium 2026, IISER Bhopal."
+    link: "https://iiser-my.sharepoint.com/:p:/g/personal/vikas25_iiserb_ac_in/IQAK_FLbtZwlQJNPVzGAHy6pAeeS6oMsjvmAJgisEA7kVjk?e=j9Uq6Q&nav=eyJzSWQiOjI1OCwiY0lkIjozNjY5Mzg0MTY3fQ"
+    linkLabel: "Poster"
+
+  - date: "Dec 2025"
+    text: "Selected for IndoML 2025 at BITS Pilani, Hyderabad Campus."
+    link: "https://indoml.in/2025/"
+    linkLabel: "IndoML 2025"
+
+
+# ---------------------------------------------------------------------
+# Education and work experience (shown side by side). logo is optional:
+# without it a graduation-cap or briefcase icon is shown.
+# ---------------------------------------------------------------------
+education:
+  - degree: "Ph.D., Electrical Engineering and Computer Science"
+    school: "IISER Bhopal"
+    years: "Present"
+    logo: null
+
+# Example to copy:
+#   - title: "Research Intern"
+#     company: "Company Name"
+#     years: "May 2026 - Jul 2026"
+#     logo: null
+workExperience: []
+
+
+# ---------------------------------------------------------------------
+# Publications. Your name (authorName) is shown in bold in author lists,
+# so write it exactly as it appears there.
+# featured: true  -> also shown on the home page
+# link is optional (null = title is not clickable).
+# ---------------------------------------------------------------------
+publications:
+  authorName: "Vikas Kumar"
+  items:
+    - title: "Paper Title One"
+      authors: "Vikas Kumar, Co-author A, Co-author B"
+      year: 2026
+      venue: "Conference or Journal Name"
+      link: null
+      featured: true
+
+    - title: "Paper Title Two"
+      authors: "Vikas Kumar, Co-author C"
+      year: 2025
+      venue: "Conference or Journal Name"
+      link: null
+      featured: true
+
+
+# ---------------------------------------------------------------------
+# Talks and presentations, grouped by category. All but title optional.
+# Example to copy:
+#   - category: "Invited Talk"
+#     title: "Talk Title"
+#     organization: "Where"
+#     date: "Jan 5, 2027"
+#     link: null
+#     image: null
+# ---------------------------------------------------------------------
+talks: []
+
+
+# ---------------------------------------------------------------------
+# Professional service (reviewing, teaching assistant, ...), same fields
+# as talks but with role instead of title.
+#   - category: "Teaching"
+#     role: "Teaching Assistant"
+#     organization: "Course name, IISER Bhopal"
+#     date: "2026"
+#     link: null
+#     image: null
+# ---------------------------------------------------------------------
+services: []
+
+
+# ---------------------------------------------------------------------
+# Skills, grouped by category name. Example to copy:
+#   skills:
+#     Programming:
+#       - name: "Python"
+#         logo: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg"
+#         proficiency: "Experienced"
+#         description: null
+# ---------------------------------------------------------------------
+skills: {}
