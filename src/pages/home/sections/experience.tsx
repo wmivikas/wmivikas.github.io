@@ -76,7 +76,7 @@ function ExperienceCard({
                 <img
                   src={entry.logo}
                   alt={`${entry.place} logo`}
-                  className="w-12 h-12 shrink-0 object-contain rounded bg-white p-1"
+                  className="w-12 h-12 shrink-0 object-contain rounded dark:bg-white"
                   loading="lazy"
                 />
               ) : (
