@@ -96,17 +96,17 @@ news:
 education:
   - degree: "Ph.D., Electrical Engineering and Computer Science"
     school: "IISER Bhopal"
-    years: "Present"
+    years: "2025 - Present"
     logo: "/images/iiser-bhopal.png"
 
   - degree: "M.Tech., Atmospheric and Climate Science"
     school: "Indian Institute of Science (IISc), Bengaluru"
-    years: null
+    years: "2023 - 2025"
     logo: "/images/iisc.png"
 
   - degree: "M.Sc., Applied Mathematics"
     school: "Gautam Buddha University"
-    years: null
+    years: "2021 - 2023"
     logo: "/images/gautam-buddha-university.png"
 
 # Newest first. Example to copy:
