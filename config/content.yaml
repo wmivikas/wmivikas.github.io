@@ -97,14 +97,38 @@ education:
   - degree: "Ph.D., Electrical Engineering and Computer Science"
     school: "IISER Bhopal"
     years: "Present"
-    logo: null
+    logo: "/images/iiser-bhopal.png"
 
-# Example to copy:
+  - degree: "M.Tech., Atmospheric and Climate Science"
+    school: "Indian Institute of Science (IISc), Bengaluru"
+    years: null
+    logo: "/images/iisc.png"
+
+  - degree: "M.Sc., Applied Mathematics"
+    school: "Gautam Buddha University"
+    years: null
+    logo: "/images/gautam-buddha-university.png"
+
+# Newest first. Example to copy:
 #   - title: "Research Intern"
 #     company: "Company Name"
 #     years: "May 2026 - Jul 2026"
 #     logo: null
-workExperience: []
+workExperience:
+  - title: "Project Scientist I"
+    company: "Indian Institute of Tropical Meteorology (IITM), Pune"
+    years: "May 2025 - Jul 2025"
+    logo: "/images/iitm-pune.png"
+
+  - title: "Data Scientist Intern"
+    company: "Flipkart, Gurugram"
+    years: "May 2024 - Oct 2024"
+    logo: "/images/flipkart.png"
+
+  - title: "Machine Learning Intern"
+    company: "Deloitte, Noida"
+    years: "May 2023 - Jul 2023"
+    logo: "/images/deloitte.png"
 
 
 # ---------------------------------------------------------------------
