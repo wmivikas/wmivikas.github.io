@@ -23,7 +23,7 @@ export default function BlogPage() {
         {posts.map((post) => (
           <Link
             key={post.slug}
-            to={`/blog/${post.slug}`}
+            to={`/blog/${post.slug}/`}
             className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 p-4 rounded-md border hover:bg-muted/80"
           >
             {post.cover && (

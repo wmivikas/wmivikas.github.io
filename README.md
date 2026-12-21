@@ -41,7 +41,7 @@ Three rules cover almost every mistake:
 ### Blog posts
 
 Each post is one folder in `public/blog/`. The folder name becomes the address:
-`public/blog/cods-2026/` is <https://wmivikas.github.io/#/blog/cods-2026>.
+`public/blog/cods-2026/` is <https://wmivikas.github.io/blog/cods-2026/>.
 
 1. Make a folder, e.g. `public/blog/my-post/` (lowercase letters, numbers, `-`).
 2. Put the text in it as `index.md`, starting with this block (`summary` and

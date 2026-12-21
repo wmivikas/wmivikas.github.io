@@ -1,5 +1,5 @@
 // Turns every public/blog/<name>/index.md into an entry of src/data/posts.ts.
-// <name> is the post's address: /#/blog/<name>. Images sit next to index.md
+// <name> is the post's address: /blog/<name>/. Images sit next to index.md
 // and are written in the text as ![description](file.gif).
 import fs from "fs";
 import path from "path";
@@ -68,6 +68,12 @@ const slugs = fs.existsSync(blogDir)
   ? fs.readdirSync(blogDir, { withFileTypes: true }).filter((entry) => entry.isDirectory()).map((entry) => entry.name)
   : [];
 const posts = slugs.map(readPost).sort((a, b) => b.date.localeCompare(a.date));
+
+// Read by build-pages.js.
+fs.writeFileSync(
+  path.join(dataDir, "generated", "posts.json"),
+  JSON.stringify(posts.map(({ html: _html, ...rest }) => rest), null, 2),
+);
 
 fs.writeFileSync(
   path.join(dataDir, "posts.ts"),

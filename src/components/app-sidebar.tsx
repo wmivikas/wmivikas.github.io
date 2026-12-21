@@ -17,9 +17,9 @@ import {
 import { profile } from "@/data/profile";
 
 const pages = [
-  { title: "About Me", url: "", icon: LuUser },
-  { title: "Publications", url: "publications", icon: LuLibraryBig },
-  { title: "Blog", url: "blog", icon: LuNotebookPen },
+  { title: "About Me", url: "/", icon: LuUser },
+  { title: "Publications", url: "/publications/", icon: LuLibraryBig },
+  { title: "Blog", url: "/blog/", icon: LuNotebookPen },
 ];
 
 // "Vikas Kumar" -> "VK", shown while the photo loads or if it is missing.

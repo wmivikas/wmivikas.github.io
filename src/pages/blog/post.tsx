@@ -20,7 +20,7 @@ function Article({ post }: { post: Post }) {
   return (
     <article className="mx-auto w-full max-w-5xl">
       <Link
-        to="/blog"
+        to="/blog/"
         className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground"
       >
         <LuArrowLeft />

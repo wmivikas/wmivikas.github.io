@@ -80,7 +80,7 @@ profile:
 news:
   - date: "Dec 2026"
     text: "Attended CODS 2026 and wrote about it: The models are getting smarter. Are we?"
-    link: "/#/blog/cods-2026"
+    link: "/blog/cods-2026/"
     linkLabel: "Read the post"
 
   - date: "Mar 2026"

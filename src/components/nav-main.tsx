@@ -21,7 +21,7 @@ export function NavMain({
 }) {
   const location = useLocation();
   const normalizePath = (path: string) =>
-    path.startsWith("/") ? path.slice(1) : path;
+    path.replace(/^\/+|\/+$/g, "");
   const isActive = (url: string) =>
     normalizePath(location.pathname) === normalizePath(url);
 

@@ -8,7 +8,7 @@
     "predev": "npm run content",
     "dev": "vite",
     "prebuild": "npm run content",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/build-pages.js",
     "preview": "vite preview",
     "lint": "eslint .",
     "format": "prettier --write 'src/**/*.{ts,tsx}'"

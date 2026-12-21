@@ -9,13 +9,19 @@ cover: "01-cover.gif"
 
 ![A sketch chart: the AI line goes up while the human patience line goes down](01-cover.gif)
 
+**About the conference**
+
+- 🎓 **What:** [CODS 2026](https://ikdd.acm.org/cods-2026/), the ACM India Joint International Conference on Data Science and Management of Data
+- 📅 **When:** 13–16 December 2026 (I was there for the first three days, 13–15 December)
+- 📍 **Where:** Dhirubhai Ambani University, Gandhinagar, Gujarat
+
 I spent three days at [CODS 2026](https://ikdd.acm.org/cods-2026/conference-program.php) with people who build AI. I heard about small models, big models, Indian models and a great many papers.
 
 I came home thinking mostly about people, and how little patience we have left. I include myself in that.
 
 ---
 
-## 🐜 Day 1: small is better. Now back to big. 🐘
+## 🐜 Day 1 (13 Dec): small is better. Now back to big. 🐘
 
 The first day started with small language models. [Mayank Singh](https://mayank4490.github.io) of IIT Gandhinagar ran a tutorial called *Small and Efficient Language Models: From Scaling Laws to On-Device Reasoning*. The part I kept: in some areas, a small model can do better than a large one.
 
@@ -27,7 +33,7 @@ Then came everything else: LLMs, more LLMs, and then some LLMs. We had learned t
 
 ---
 
-## 🗣️ Day 2: everyone is right, so nobody is listening 🙉
+## 🗣️ Day 2 (14 Dec): everyone is right, so nobody is listening 🙉
 
 [Nisheeth Vishnoi](https://www.cs.yale.edu/homes/vishnoi/Home.html) of Yale gave the opening keynote, *AI, Work, and Human Ability*. One of its questions was what happens to our own ability when we keep handing work to AI.
 
@@ -43,7 +49,7 @@ Dinner was very good, though. 🍛 No debate there. I ate, went back to my room,
 
 ---
 
-## 🇮🇳 Day 3: we did this, we did that
+## 🇮🇳 Day 3 (15 Dec): we did this, we did that
 
 Next came indigenous AI. [Ganesh Ramakrishnan](https://www.cse.iitb.ac.in/~ganesh/) of IIT Bombay spoke about BharatGen, which builds models for India's 22 scheduled languages. I was happy to hear it. India should build its own models for its own languages.
 
