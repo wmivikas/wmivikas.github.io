@@ -31,7 +31,7 @@ function Article({ post }: { post: Post }) {
         {profile.name} · {formatDate(post.date)}
       </p>
       <div
-        className="prose sm:prose-lg dark:prose-invert max-w-none mt-8 prose-img:w-full prose-img:rounded-md"
+        className="prose sm:prose-lg dark:prose-invert max-w-none mt-8 prose-img:w-full prose-img:rounded-md prose-table:block prose-table:overflow-x-auto prose-th:whitespace-nowrap prose-td:min-w-28"
         dangerouslySetInnerHTML={{ __html: post.html }}
       />
     </article>
