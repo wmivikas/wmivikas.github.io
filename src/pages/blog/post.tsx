@@ -18,7 +18,7 @@ function Article({ post }: { post: Post }) {
   usePageTitle(post.title);
 
   return (
-    <article className="mx-auto w-full max-w-prose">
+    <article className="mx-auto w-full max-w-5xl">
       <Link
         to="/blog"
         className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground"
@@ -31,7 +31,7 @@ function Article({ post }: { post: Post }) {
         {profile.name} · {formatDate(post.date)}
       </p>
       <div
-        className="prose dark:prose-invert mt-8 prose-img:w-full prose-img:rounded-md"
+        className="prose sm:prose-lg dark:prose-invert max-w-none mt-8 prose-img:w-full prose-img:rounded-md"
         dangerouslySetInnerHTML={{ __html: post.html }}
       />
     </article>

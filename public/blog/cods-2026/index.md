@@ -108,4 +108,4 @@ I still don't know exactly where we are. But I would like us to accept it, whate
 
 Design something. Appreciate someone. Enjoy the work. ✨
 
-And if you reached this line without checking your phone, you have more patience than I do. 🏆
+And if you reached this line without checking your phone, opening a new Chrome tab, or drifting off to some other task, I really appreciate you. Your attention is in good health, and you have more patience than I do. 🏆

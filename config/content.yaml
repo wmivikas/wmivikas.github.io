@@ -78,6 +78,11 @@ profile:
 # News, newest first. link and linkLabel are optional.
 # ---------------------------------------------------------------------
 news:
+  - date: "Dec 2026"
+    text: "Attended CODS 2026 and wrote about it: The models are getting smarter. Are we?"
+    link: "/#/blog/cods-2026"
+    linkLabel: "Read the post"
+
   - date: "Mar 2026"
     text: "Poster presentation at the EECS Symposium 2026, IISER Bhopal."
     link: "https://iiser-my.sharepoint.com/:p:/g/personal/vikas25_iiserb_ac_in/IQAK_FLbtZwlQJNPVzGAHy6pAeeS6oMsjvmAJgisEA7kVjk?e=j9Uq6Q&nav=eyJzSWQiOjI1OCwiY0lkIjozNjY5Mzg0MTY3fQ"

@@ -9,7 +9,7 @@ export default function BlogPage() {
   usePageTitle("Blog");
 
   return (
-    <div className="mx-auto w-full max-w-3xl">
+    <div className="mx-auto w-full max-w-5xl">
       <h1 className="flex flex-row justify-center items-center gap-4 text-4xl font-semibold">
         <LuNotebookPen />
         Blog
@@ -30,7 +30,7 @@ export default function BlogPage() {
               <img
                 src={post.cover}
                 alt=""
-                className="w-full sm:w-56 shrink-0 rounded"
+                className="w-full sm:w-72 shrink-0 rounded"
                 loading="lazy"
               />
             )}

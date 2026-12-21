@@ -26,7 +26,7 @@ export default function NewsSection() {
                   {" "}
                   <a
                     href={item.link}
-                    target="_blank"
+                    target={item.link.startsWith("http") ? "_blank" : undefined}
                     rel="noopener noreferrer"
                     className="font-medium underline underline-offset-4 hover:opacity-80"
                   >
