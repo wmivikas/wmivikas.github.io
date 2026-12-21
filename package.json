@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "content": "node scripts/generate-site-json.js config/content.yaml && node scripts/yaml-to-ts.js config/content.yaml",
+    "content": "node scripts/generate-site-json.js config/content.yaml && node scripts/yaml-to-ts.js config/content.yaml && node scripts/build-posts.js",
     "predev": "npm run content",
     "dev": "vite",
     "prebuild": "npm run content",
@@ -48,6 +48,7 @@
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.4.19",
     "globals": "^16.0.0",
+    "marked": "^18.4.2",
     "tw-animate-css": "^1.3.0",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.47.0",

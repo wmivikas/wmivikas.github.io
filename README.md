@@ -38,6 +38,27 @@ Three rules cover almost every mistake:
 - **Logos** for education or talks: put the file in `public/images/` and write
   `logo: "/images/name.png"`, or paste a full `https://` image link.
 
+### Blog posts
+
+Each post is one folder in `public/blog/`. The folder name becomes the address:
+`public/blog/cods-2026/` is <https://wmivikas.github.io/#/blog/cods-2026>.
+
+1. Make a folder, e.g. `public/blog/my-post/` (lowercase letters, numbers, `-`).
+2. Put the text in it as `index.md`, starting with this block (`summary` and
+   `cover` are optional):
+
+   ```
+   ---
+   title: "My post"
+   date: "2026-12-21"
+   summary: "One line shown in the list."
+   cover: "cover.gif"
+   ---
+   ```
+
+3. Put the images in the same folder and write `![description](cover.gif)`.
+4. Commit and push. The Blog page lists posts newest first.
+
 ## If a change doesn't appear
 
 Open the repository's **Actions** tab on GitHub.

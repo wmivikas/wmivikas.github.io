@@ -30,3 +30,6 @@ src/data/
 
 # Local assistant settings
 .claude/
+
+# Downloaded archives
+*.zip

@@ -101,3 +101,13 @@ export interface SkillItem {
 }
 
 export type SkillsType = Record<string, SkillItem[]>;
+
+// A blog post, generated from public/blog/<slug>/index.md.
+export interface Post {
+  slug: string;
+  title: string;
+  date: string;
+  summary: string | null;
+  cover: string | null;
+  html: string;
+}
