@@ -15,7 +15,7 @@ cover: "01-cover.gif"
 - 📅 **When:** 13–16 December 2026 (I was there from Day 0 to Day 2, 13–15 December)
 - 📍 **Where:** Dhirubhai Ambani University, Gandhinagar, Gujarat
 
-**The sessions I write about here** ([full program](https://ikdd.acm.org/cods-2026/conference-program.php))
+**The sessions I write about here**
 
 | Day | Time | Session | Speaker |
 | --- | --- | --- | --- |
