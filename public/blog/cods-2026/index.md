@@ -79,7 +79,7 @@ The models get smarter day by day, and we have found a way to be busy without th
 
 It would be easy to stop here and blame the room. But I have been watching myself too.
 
-Over the last three years I have become much more impatient. I get irritated faster. I find it hard to sit without my phone, and when nothing is happening, I need something to happen.
+Over the last one and a half years, I have become much more impatient. I get irritated faster. I find it hard to sit without my phone, and when nothing is happening, I need something to happen.
 
 ![A battery at 4 percent titled my patience, with a remind me later button](04-battery.gif)
 
