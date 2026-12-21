@@ -15,15 +15,6 @@ cover: "01-cover.gif"
 - 📅 **When:** 13–16 December 2026 (I was there from Day 0 to Day 2, 13–15 December)
 - 📍 **Where:** Dhirubhai Ambani University, Gandhinagar, Gujarat
 
-**The sessions I write about here**
-
-| Day | Time | Session | Speaker |
-| --- | --- | --- | --- |
-| Day 0, 13 Dec | 9:00 AM – 12:00 PM | Tutorial: Small and Efficient Language Models: From Scaling Laws to On-Device Reasoning | Mayank Singh, IIT Gandhinagar |
-| Day 1, 14 Dec | 9:30 – 10:30 AM | Keynote 1: AI, Work, and Human Ability | Nisheeth Vishnoi, Yale University |
-| Day 2, 15 Dec | 9:00 – 10:00 AM | Keynote 3: The Scaling Loop: The Secret Relationship Between Small and Big Models from the experience at BharatGen | Ganesh Ramakrishnan, IIT Bombay |
-| Day 2, 15 Dec | 1:30 – 2:30 PM | Keynote 4: From Papers to Impact: Reimagining Research in the Age of AI | Manohar Swaminathan, Microsoft Research India |
-
 I spent three days at [CODS 2026](https://ikdd.acm.org/cods-2026/conference-program.php) with people who build AI. I heard about small models, big models, Indian models and a great many papers.
 
 I came home thinking mostly about people, and how little patience we have left. I include myself in that.
